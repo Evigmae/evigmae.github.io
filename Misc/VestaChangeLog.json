@@ -1,5 +1,18 @@
 [
   {
+    "version": "PLAYTEST - 150.1",
+    "date": "2026/07/26",
+    "items":
+    [
+      "Victory screen list of Settlements is now sorted by total generated",
+      "Fixed monument showing incorrect build price",
+      "Fixed temple showing the incorrect amount to trigger x2 speed",
+      "Fixed things not being flagged for demolition correctly",
+      "Fixed issue with idling Bandits",
+      "Fixed Waypost not doing anything when demolished"
+    ]
+  },
+  {
     "version": "PLAYTEST - 150.0",
     "date": "2026/07/26",
     "items":
