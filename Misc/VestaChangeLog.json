@@ -1,5 +1,15 @@
 [
-    {
+  {
+    "version": "DEMO 3 - 151.1",
+    "date": "2026/07/28",
+    "items":
+    [
+      "Added back missing game icon",
+      "Senders now pop at 2",
+      "Fixed world-timer displaying incorrect day/year info"
+    ]
+  },
+  {
     "version": "DEMO 3 - 151.0",
     "date": "2026/07/28",
     "items":
