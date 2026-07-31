@@ -49,3 +49,10 @@ body {
   font-size: 13px;
   background: #0a0a0a;
 }
+
+.press-row video {
+  width: 100%;
+  max-height: 320px;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
