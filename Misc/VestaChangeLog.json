@@ -4,10 +4,10 @@
     "date": "2026/08/02",
     "items":
     [
-      "When using Demolition on a Hill tile, it now correctly returns to normal",
-      "Goods stolen by bandits now correctly account for Senders cargo",
-      "Fishinghut upgrade preview now correctly rotates to fit",
-      "Guardtower radius now visible in preview even it not built yet",
+      "When using Demolition on a Hill tile, it now correctly returns to be Floor Type",
+      "Amounts stolen by bandits now correctly account for inter-settlement cargo",
+      "Fishinghut upgrade preview now correctly rotates",
+      "The Guardtower radius is now visible in preview even if the power is pending",
       "Various minor tweaks here and there"
     ]
   },
