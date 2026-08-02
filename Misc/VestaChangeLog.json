@@ -1,5 +1,17 @@
 [
   {
+    "version": "DEMO 3 - 151.2",
+    "date": "2026/08/02",
+    "items":
+    [
+      "When using Demolition on a Hill tile, it now correctly returns to normal",
+      "Goods stolen by bandits now correctly account for Senders cargo",
+      "Fishinghut upgrade preview now correctly rotates to fit",
+      "Guardtower radius now visible in preview even it not built yet",
+      "Various minor tweaks here and there"
+    ]
+  },
+  {
     "version": "DEMO 3 - 151.1",
     "date": "2026/07/28",
     "items":
