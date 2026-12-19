@@ -1,0 +1,152 @@
+<!-- MADE BY EVIGMAE 2025 -->
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+
+<!-- PAGE PROPERTIES -->
+
+<head>
+    <title>Project Ares</title>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'none';
+                   base-uri 'none';
+                   form-action 'none';
+                   style-src 'self';
+                   img-src 'self';
+                   frame-src https://www.youtube.com">
+
+    <link rel="stylesheet" href="/Style_social.css">
+    <link rel="stylesheet" href="/Style_a04.css">
+    <link rel="icon" type="image/png" href="/images/favicon%20x16.png" sizes="16x16"/>
+    <link rel="icon" type="image/png" href="/images/favicon%20x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/images/favicon%20x48.png" sizes="48x48" />
+
+    <!-- Link previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ url }}">
+    <meta property="og:title" content="Project Ares">
+    <meta property="og:description" content="{{ ares.preview }}">
+    <meta property="og:image" content="https://benerot.com/images/Cover_Bandits_EnterTheFray.jpg">
+    <meta property="og:image:alt" content="{{ ares.cover }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://benerot.com/images/Cover_Bandits_EnterTheFray.jpg">
+    <meta name="twitter:image:alt" content="{{ ares.cover }}">
+
+    {{ head }}
+</head>
+
+<body>
+    <!-- PAGE TITLE -->
+
+    <header>
+        <div id="niceimg">
+            <img src="/images/Cover_Bandits_EnterTheFray.jpg" alt="Project Ares">
+        </div>
+    </header>
+
+    <!-- SOCIAL MEDIA LINKS -->
+
+    <div id="social">
+        <a title="{{ common.x }}" href="https://x.com/BenerotEmpire" target="_blank" rel="noopener"><div class="brand" id="X"></div></a>
+        <a title="{{ common.bluesky }}" href="https://bsky.app/profile/benerot.com" target="_blank" rel="noopener"><div class="brand" id="Bluesky"></div></a>
+        <a title="{{ common.youtube }}" href="https://youtube.com/@BenerotEmpire" target="_blank" rel="noopener"><div class="brand" id="Youtube"></div></a>
+        <a title="{{ common.steam }}" href="https://store.steampowered.com/dev/benerot" target="_blank" rel="noopener"><div class="brand" id="Steam"></div></a>
+        <a title="{{ common.discord }}" href="https://discord.gg/NggqrN5" target="_blank" rel="noopener"><div class="brand" id="Discord"></div></a>
+        <a title="{{ common.twitch }}" href="https://www.twitch.tv/benerotempire" target="_blank" rel="noopener"><div class="brand" id="Twitch"></div></a>
+        <a title="{{ common.instagram }}" href="https://www.instagram.com/benerotempire/" target="_blank" rel="noopener"><div class="brand" id="Instagram"></div></a>
+    </div>
+
+    {{ switcher }}
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+        <div id="bandits"><a id="Bandits"></a>
+
+            <!-- STORE LINKS -->
+
+            <div id="storelinks">
+                <h1>{{ ares.release_date }}</h1>
+            </div>
+
+            <!-- ABOUT -->
+
+            <div id="GameInfo" class="game-info">
+                <h2>PROJECT ARES</h2>
+
+                <p>{{ ares.origin }}<br>
+                    {{ ares.reboot }}</p>
+                <br>
+                <iframe id="video" class="game-video" width="560" height="315"
+                        title="{{ ares.video }}"
+                        src="https://www.youtube.com/embed/z77T5dggOI4?si=8qJa-qkQearAxa-y"
+                        allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+
+                <p>
+                    {{ ares.prototypes }}
+                </p>
+                <p>{{ ares.progress }}<br>
+
+                    <img src="/images/TheResistance.jpg" alt="{{ ares.resistance }}">
+                    <br>
+                    {{ common.news }}</p>
+                <br>
+                <br>
+            </div>
+
+            <div id="MailingList">
+                <a title="{{ common.mailing_title }}" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSduO-ROTF5lkuGSEzjZuL5Eb1ku8jZPo_QbjccRb8oVLNN7tQ/viewform?usp=sf_link"><p>{{ common.mailing_benerot }}</p></a>
+            </div>
+
+            <div class="game-info">
+                <h2>{{ ares.about }}</h2>
+
+                <p>
+                    {{ ares.gameplay }}
+                </p>
+
+                <h2>{{ ares.features }}</h2>
+                <ul>
+                    <li><p>{{ ares.characters }}</p></li>
+                    <li><p>{{ common.abilities }}</p></li>
+                    <li><p>{{ ares.terrain }}</p></li>
+                    <li><p>{{ ares.campaign }}</p></li>
+                    <li><p>{{ ares.missions }}</p></li>
+                    <li><p>{{ ares.arenas }}</p></li>
+                </ul>
+
+                <p>{{ ares.release }}</p>
+
+                <br>
+
+                <img src="/images/TheConclave.jpg" alt="{{ ares.conclave }}">
+            </div>
+            <hr>
+
+        </div>
+
+        <!-- BACK TO MAIN -->
+
+        <a href="index.html">
+            <footer>
+                <p class="home-label"><img src="/images/Benerot%20Logo.png" alt=""> {{ common.home }}</p>
+            </footer>
+        </a>
+
+        <!-- hover images preload -->
+
+        <div id="preload">
+            <!-- Social Branding -->
+            <img src="/images/b_x_color.png" alt="">
+            <img src="/images/b_bluesky_color.png" alt="">
+            <img src="/images/b_youtube_color.png" alt="">
+            <img src="/images/b_steam_color.png" alt="">
+            <img src="/images/b_twitch_color.png" alt="">
+            <img src="/images/b_discord_color.png" alt="">
+            <img src="/images/b_instagram_color.png" alt="">
+            <img src="/images/b_mail_hover.png" alt="">
+        </div>
+    </main>
+</body>
+</html>

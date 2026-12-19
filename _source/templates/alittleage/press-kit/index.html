@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none';
+                 base-uri 'none';
+                 form-action 'none';
+                 style-src 'self';
+                 img-src 'self';
+                 media-src 'self'">
+  <title>{{ press.title }}</title>
+  <link rel="stylesheet" href="/alittleage/press-kit/style.css">
+
+  <!-- Link previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ url }}">
+  <meta property="og:title" content="{{ press.preview_title }}">
+  <meta property="og:description" content="{{ press.preview }}">
+  <meta property="og:image" content="https://benerot.com/images/Cover_ALittleAge.jpg">
+  <meta property="og:image:alt" content="{{ age.cover }}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://benerot.com/images/Cover_ALittleAge.jpg">
+  <meta name="twitter:image:alt" content="{{ age.cover }}">
+
+    {{ head }}
+</head>
+<body>
+    {{ switcher }}
+
+  <div class="presskit">
+
+    <h1 class="press-title">{{ press.title }}</h1>
+
+    <div class="press-note">
+    {{ press.instructions }}
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.promo }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/PromoArt_ALittleAge.png" alt="{{ press.promo_alt }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.logo }}</strong><br>
+        {{ press.transparency }}
+      </div>
+      <img src="/alittleage/press-kit/Logo_ALittleAge.png" alt="{{ press.logo_alt }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.art }}</strong><br>
+        1920x1920 PNG.
+      </div>
+      <img src="/alittleage/press-kit/KeyArtwork_ALittleAge.png" alt="{{ press.art_alt }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.studio }}</strong><br>
+        {{ press.background }}
+      </div>
+      <img src="/alittleage/press-kit/Logo_Benerot.png" alt="{{ common.logo }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.trailer }}</strong><br>
+        1920x1080 MP4.
+      </div>
+      <video controls preload="metadata">
+        <source src="/alittleage/press-kit/TrailerDemo3.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.shot_1 }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/A.png" alt="{{ press.shot_alt_1 }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.shot_2 }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/B.png" alt="{{ press.shot_alt_2 }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.shot_3 }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/C.png" alt="{{ press.shot_alt_3 }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.shot_4 }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/D.png" alt="{{ press.shot_alt_4 }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.shot_5 }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/E.png" alt="{{ press.shot_alt_5 }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.shot_6 }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/F.png" alt="{{ press.shot_alt_6 }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.shot_7 }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/G.png" alt="{{ press.shot_alt_7 }}">
+    </div>
+
+    <div class="press-row">
+      <div class="press-desc">
+        <strong>{{ press.shot_8 }}</strong><br>
+        1920x1080 PNG.
+      </div>
+      <img src="/alittleage/press-kit/H.png" alt="{{ press.shot_alt_8 }}">
+    </div>
+
+  </div>
+</body>
+</html>

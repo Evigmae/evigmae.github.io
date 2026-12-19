@@ -1,0 +1,130 @@
+<!-- MADE BY EVIGMAE 2025 -->
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+
+<!-- PAGE PROPERTIES -->
+
+<head>
+    <title>Project Tellus</title>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'none';
+                   base-uri 'none';
+                   form-action 'none';
+                   style-src 'self';
+                   img-src 'self'">
+
+    <link rel="stylesheet" href="/Style_social.css">
+    <link rel="stylesheet" href="/Style_a05.css">
+    <link rel="icon" type="image/png" href="/images/favicon%20x16.png" sizes="16x16"/>
+    <link rel="icon" type="image/png" href="/images/favicon%20x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/images/favicon%20x48.png" sizes="48x48" />
+
+    <!-- Link previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ url }}">
+    <meta property="og:title" content="Project Tellus">
+    <meta property="og:description" content="{{ tellus.preview }}">
+    <meta property="og:image" content="https://benerot.com/images/Cover_Tellus.jpg">
+    <meta property="og:image:alt" content="{{ tellus.cover }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://benerot.com/images/Cover_Tellus.jpg">
+    <meta name="twitter:image:alt" content="{{ tellus.cover }}">
+
+    {{ head }}
+</head>
+
+<body>
+    <!-- PAGE TITLE -->
+
+    <!--
+    <header>
+        <div id="niceimg">
+            <img alt="Header IMG" src="/images/Cover_Tellus.jpg"/>
+        </div>
+    </header>
+    -->
+
+    <!-- SOCIAL MEDIA LINKS -->
+
+    <div id="social">
+        <a title="{{ common.x }}" href="https://x.com/BenerotEmpire" target="_blank" rel="noopener"><div class="brand" id="X"></div></a>
+        <a title="{{ common.bluesky }}" href="https://bsky.app/profile/benerot.com" target="_blank" rel="noopener"><div class="brand" id="Bluesky"></div></a>
+        <a title="{{ common.youtube }}" href="https://youtube.com/@BenerotEmpire" target="_blank" rel="noopener"><div class="brand" id="Youtube"></div></a>
+        <a title="{{ common.steam }}" href="https://store.steampowered.com/dev/benerot" target="_blank" rel="noopener"><div class="brand" id="Steam"></div></a>
+        <a title="{{ common.discord }}" href="https://discord.gg/NggqrN5" target="_blank" rel="noopener"><div class="brand" id="Discord"></div></a>
+        <a title="{{ common.twitch }}" href="https://www.twitch.tv/benerotempire" target="_blank" rel="noopener"><div class="brand" id="Twitch"></div></a>
+        <a title="{{ common.instagram }}" href="https://www.instagram.com/benerotempire/" target="_blank" rel="noopener"><div class="brand" id="Instagram"></div></a>
+    </div>
+
+    {{ switcher }}
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+        <div id="content">
+
+            <!-- ABOUT -->
+
+            <div id="GameInfo" class="game-info">
+
+                <h2>PROJECT TELLUS</h2>
+
+                <p>
+                    {{ tellus.intro }}
+                </p>
+                <p>{{ tellus.world }}</p>
+                <p>
+                    {{ tellus.activities }}
+                </p>
+                <p>
+                    {{ tellus.adventure }}
+                </p>
+                <br>
+                <p>
+                    {{ tellus.prototype }}
+                </p>
+
+                <a href="/images/Screenshot_Tellus_v0_3.png" target="_blank" rel="noopener"><img src="/images/Screenshot_Tellus_v0_3.png" alt="{{ tellus.screenshot }}"></a>
+                <!-- Video coming soon -->
+
+                <p>
+                    {{ tellus.inspiration }}
+                </p>
+                <p>
+                    {{ tellus.development }}
+                </p>
+
+            </div>
+
+            <div id="MailingList">
+                <a title="{{ common.mailing_title }}" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSduO-ROTF5lkuGSEzjZuL5Eb1ku8jZPo_QbjccRb8oVLNN7tQ/viewform?usp=sf_link"><p>{{ common.mailing_benerot }}</p></a>
+            </div>
+
+            <hr>
+        </div>
+
+        <!-- BACK TO MAIN -->
+
+        <a href="index.html">
+            <footer>
+                <p class="home-label"><img src="/images/Benerot%20Logo.png" alt=""> {{ common.home }}</p>
+            </footer>
+        </a>
+
+        <!-- hover images preload -->
+
+        <div id="preload">
+            <!-- Social Branding -->
+            <img src="/images/b_x_color.png" alt="">
+            <img src="/images/b_bluesky_color.png" alt="">
+            <img src="/images/b_youtube_color.png" alt="">
+            <img src="/images/b_steam_color.png" alt="">
+            <img src="/images/b_twitch_color.png" alt="">
+            <img src="/images/b_discord_color.png" alt="">
+            <img src="/images/b_instagram_color.png" alt="">
+        </div>
+    </main>
+</body>
+</html>

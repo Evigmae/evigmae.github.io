@@ -1,0 +1,88 @@
+/* Shared social links */
+#social {
+    width: 900px;
+    height: 75px;
+    text-align: center;
+    margin: 25px auto;
+    display: grid;
+    grid-auto-flow: column;
+}
+
+.brand {
+    height: 75px;
+    width: 75px;
+    display: inline-block;
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: background-image 0.25s;
+}
+
+#X.brand {
+    background-image: url(images/b_x.png);
+}
+
+#X.brand:hover {
+    background-image: url(images/b_x_color.png);
+}
+
+#Bluesky.brand {
+    background-image: url(images/b_bluesky.png);
+}
+
+#Bluesky.brand:hover {
+    background-image: url(images/b_bluesky_color.png);
+}
+
+#Steam.brand {
+    background-image: url(images/b_steam.png);
+}
+
+#Steam.brand:hover {
+    background-image: url(images/b_steam_color.png);
+}
+
+#Discord.brand {
+    background-image: url(images/b_discord.png);
+}
+
+#Discord.brand:hover {
+    background-image: url(images/b_discord_color.png);
+}
+
+#Twitch.brand {
+    background-image: url(images/b_twitch.png);
+}
+
+#Twitch.brand:hover {
+    background-image: url(images/b_twitch_color.png);
+}
+
+#Instagram.brand {
+    background-image: url(images/b_instagram.png);
+}
+
+#Instagram.brand:hover {
+    background-image: url(images/b_instagram_color.png);
+}
+
+#Youtube.brand {
+    background-image: url(images/b_youtube.png);
+}
+
+#Youtube.brand:hover {
+    background-image: url(images/b_youtube_color.png);
+}
+
+/* Homepage button on game pages */
+.home-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.home-label img {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}

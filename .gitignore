@@ -11,3 +11,6 @@
 
 # Ignore "Hidden" Folder
 /Hidden
+
+# Local agent instructions
+/AGENTS.md

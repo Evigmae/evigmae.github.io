@@ -1,59 +1,26 @@
-/*----------------------------------------------------------*/
-/*ECHOES OF UNREST*/
-/*----------------------------------------------------------*/
-body{
+/* ECHOES OF UNREST */
+
+body {
     margin: 0;
     background-color: #070707;
 }
-/*----------------------------------------------------------*/
-/*HEADER IMG AND TITLE*/
-/*----------------------------------------------------------*/
-#niceimg{
+
+/* HEADER IMG AND TITLE */
+
+#niceimg {
     height: 100%;
     width: 100%;
     background-color: #363636;
 }
-#niceimg img{
+
+#niceimg img {
     width: 100%;
     margin-bottom: -4px;
 }
-/*----------------------------------------------------------*/
-/*SOCIAL MEDIA LINKS*/
-/*----------------------------------------------------------*/
-#social{
-    width: 900px;
-    height: 75px;
-    text-align: center;
-    margin: 25px auto;
-    display: grid;
-    grid-auto-flow: column;
-}
-.brand{
-    height: 75px;
-    width: 75px;
-    display: inline-block;
-    background-size: contain;
-    background-repeat: no-repeat;
-    transition: background-image 0.25s;
-}
-#X.brand{background-image: url(images/b_x.png);}
-#X.brand:hover{background-image: url(images/b_x_color.png);}
-#Bluesky.brand{background-image: url(images/b_bluesky.png);}
-#Bluesky.brand:hover{background-image: url(images/b_bluesky_color.png);}
-#Steam.brand{background-image: url(images/b_steam.png);}
-#Steam.brand:hover{background-image: url(images/b_steam_color.png);}
-#Discord.brand{background-image: url(images/b_discord.png);}
-#Discord.brand:hover{background-image: url(images/b_discord_color.png);}
-#Twitch.brand{background-image: url(images/b_twitch.png);}
-#Twitch.brand:hover{background-image: url(images/b_twitch_color.png);}
-#Instagram.brand{background-image: url(images/b_instagram.png);}
-#Instagram.brand:hover{background-image: url(images/b_instagram_color.png);}
-#Youtube.brand{background-image: url(images/b_youtube.png);}
-#Youtube.brand:hover{background-image: url(images/b_youtube_color.png);}
-/*----------------------------------------------------------*/
-/*MAIN*/
-/*----------------------------------------------------------*/
-#content{
+
+/* MAIN */
+
+#content {
     width: 900px;
     margin: 20px auto;
     text-align: justify;
@@ -61,45 +28,50 @@ body{
     color: #eee;
     font-size: 22px;
 }
-/*----------------------------------------------------------*/
-/*VIDEO*/
-/*----------------------------------------------------------*/
-#video{
+
+/* VIDEO */
+
+.game-video {
+    border: 0;
     width: 900px;
     height: 500px;
-    margin: 20px 0px;
+    margin: 20px 0;
 }
-/*----------------------------------------------------------*/
-/*ABOUT*/
-/*----------------------------------------------------------*/
-#GameInfo{
-    padding-top: 0px;
+
+/* ABOUT */
+
+.game-info {
+    padding-top: 0;
     height: auto;
     margin-bottom: 50px;
 }
-#GameInfo p{
+
+.game-info p {
     font-size: 18px;
-    margin-bottom: 0px;
+    margin-bottom: 0;
     margin-top: 10px;
 }
-#GameInfo h2{
+
+.game-info h2 {
     font-size: 25px;
     margin-top: 20px;
     margin-bottom: 10px;
 }
-#GameInfo h3{
+
+.game-info h3 {
     font-size: 30px;
     margin-top: 10px;
     margin-bottom: 5px;
 }
-#GameInfo img{
+
+.game-info img {
     width: auto;
     margin-top: 30px;
 }
-/*----------------------------------------------------------*/
-/*BACK TO MAIN*/
-/*----------------------------------------------------------*/
-footer{
+
+/* BACK TO MAIN */
+
+footer {
     text-align: center;
     width: 200px;
     margin: 25px auto;
@@ -110,17 +82,21 @@ footer{
     transition: background-color 0.25s;
     border-radius: 10px;
 }
-footer p{
+
+footer p {
     padding: 10px;
 }
-footer:hover{background-color: #444;}
-/*----------------------------------------------------------*/
-/*EXTRAS*/
-/*----------------------------------------------------------*/
-#MailingList{
+
+footer:hover {
+    background-color: #444;
+}
+
+/* EXTRAS */
+
+#MailingList {
     background-image: url(images/b_mail.png);
     background-color: #444;
-    margin: 0px auto 50px auto;
+    margin: 0 auto 50px auto;
     height: 75px;
     width: 320px;
     text-align: center;
@@ -128,16 +104,41 @@ footer:hover{background-color: #444;}
     background-repeat: no-repeat;
     transition: background-image 0.25s;
 }
-#MailingList:hover{background-image: url(images/b_mail_hover.png);}
-#MailingList p{
-    margin: 0px 0px 0px 60px;    
-    padding: 10px 0px;
-    border: 0px;
+
+#MailingList:hover {
+    background-image: url(images/b_mail_hover.png);
 }
 
-hr{width: 900px;}
-#preload img{height: 0;}
-a:link{text-decoration:none; color:white;}
-a:visited{text-decoration:none; color:white;}
-a:hover{text-decoration:none; color:#cccccc;}
-a:active{text-decoration:none; color:white;}
+#MailingList p {
+    margin: 0 0 0 60px;
+    padding: 10px 0;
+    border: 0;
+}
+
+hr {
+    width: 900px;
+}
+
+#preload img {
+    height: 0;
+}
+
+a:link {
+    text-decoration: none;
+    color: white;
+}
+
+a:visited {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    text-decoration: none;
+    color: #cccccc;
+}
+
+a:active {
+    text-decoration: none;
+    color: white;
+}

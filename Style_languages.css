@@ -1,0 +1,36 @@
+/* Language selector shared by all translated pages */
+.languages {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background-color: #0d0d0d;
+    font-family: monospace;
+    font-size: 18px;
+}
+
+#social + .languages {
+    margin-bottom: 20px;
+    background-color: transparent;
+}
+
+.languages a {
+    padding: 10px 12px;
+    color: #aaa;
+    text-decoration: none;
+}
+
+.languages a[aria-current],
+.languages a:hover,
+.languages a:focus-visible {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Larger tap targets on phones with the site's desktop-width layout. */
+@media (pointer: coarse) {
+    .languages a {
+        font-size: 32px;
+        padding: 22px 30px;
+    }
+}

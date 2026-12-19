@@ -1,0 +1,123 @@
+<!-- MADE BY EVIGMAE 2025 -->
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+
+<!-- PAGE PROPERTIES -->
+
+<head>
+    <title>Project Mercury</title>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'none';
+                   base-uri 'none';
+                   form-action 'none';
+                   style-src 'self';
+                   img-src 'self';
+                   frame-src https://www.youtube.com">
+
+    <link rel="stylesheet" href="/Style_social.css">
+    <link rel="stylesheet" href="/Style_b02.css">
+    <link rel="icon" type="image/png" href="/images/favicon%20x16.png" sizes="16x16"/>
+    <link rel="icon" type="image/png" href="/images/favicon%20x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/images/favicon%20x48.png" sizes="48x48" />
+
+    <!-- Link previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ url }}">
+    <meta property="og:title" content="Project Mercury: Echoes of Unrest">
+    <meta property="og:description" content="{{ mercury.preview }}">
+    <meta property="og:image" content="https://benerot.com/images/Cover_Echoes.jpg">
+    <meta property="og:image:alt" content="{{ mercury.cover }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://benerot.com/images/Cover_Echoes.jpg">
+    <meta name="twitter:image:alt" content="{{ mercury.cover }}">
+
+    {{ head }}
+</head>
+
+<body>
+    <!-- PAGE TITLE -->
+
+    <header>
+        <div id="niceimg">
+            <img src="/images/Cover_Echoes.jpg" alt="Project Mercury: Echoes of Unrest">
+        </div>
+    </header>
+
+    <!-- SOCIAL MEDIA LINKS -->
+
+    <div id="social">
+        <a title="{{ common.x }}" href="https://x.com/BenerotEmpire" target="_blank" rel="noopener"><div class="brand" id="X"></div></a>
+        <a title="{{ common.bluesky }}" href="https://bsky.app/profile/benerot.com" target="_blank" rel="noopener"><div class="brand" id="Bluesky"></div></a>
+        <a title="{{ common.youtube }}" href="https://youtube.com/@BenerotEmpire" target="_blank" rel="noopener"><div class="brand" id="Youtube"></div></a>
+        <a title="{{ common.steam }}" href="https://store.steampowered.com/dev/benerot" target="_blank" rel="noopener"><div class="brand" id="Steam"></div></a>
+        <a title="{{ common.discord }}" href="https://discord.gg/NggqrN5" target="_blank" rel="noopener"><div class="brand" id="Discord"></div></a>
+        <a title="{{ common.twitch }}" href="https://www.twitch.tv/benerotempire" target="_blank" rel="noopener"><div class="brand" id="Twitch"></div></a>
+        <a title="{{ common.instagram }}" href="https://www.instagram.com/benerotempire/" target="_blank" rel="noopener"><div class="brand" id="Instagram"></div></a>
+    </div>
+
+    {{ switcher }}
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+        <div id="content">
+
+            <!-- ABOUT -->
+
+            <div id="GameInfo" class="game-info">
+
+                <h2>PROJECT MERCURY</h2>
+
+                <p>
+                    {{ mercury.intro }}
+                </p>
+                <p>{{ mercury.choices }}</p>
+                <p>{{ mercury.progress }}</p>
+                <br>
+
+                <iframe id="video" class="game-video"
+                        title="{{ mercury.video }}"
+                        src="https://www.youtube.com/embed/ld4my_xO2ZU" allowfullscreen></iframe>
+
+                <p>
+                    {{ mercury.world }}
+                </p>
+                <p>
+                    {{ mercury.branches }}
+                </p>
+
+                <img src="/images/EoU_Light.jpg" alt="{{ mercury.image }}">
+            </div>
+
+            <div id="MailingList">
+                <a title="{{ common.mailing_title }}" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSduO-ROTF5lkuGSEzjZuL5Eb1ku8jZPo_QbjccRb8oVLNN7tQ/viewform?usp=sf_link"><p>{{ common.mailing_benerot }}</p></a>
+            </div>
+
+            <hr>
+        </div>
+
+        <!-- BACK TO MAIN -->
+
+        <a href="index.html">
+            <footer>
+                <p class="home-label"><img src="/images/Benerot%20Logo.png" alt=""> {{ common.home }}</p>
+            </footer>
+        </a>
+
+        <!-- hover images preload -->
+
+        <div id="preload">
+            <!-- Social Branding -->
+            <img src="/images/b_x_color.png" alt="">
+            <img src="/images/b_bluesky_color.png" alt="">
+            <img src="/images/b_youtube_color.png" alt="">
+            <img src="/images/b_steam_color.png" alt="">
+            <img src="/images/b_twitch_color.png" alt="">
+            <img src="/images/b_discord_color.png" alt="">
+            <img src="/images/b_instagram_color.png" alt="">
+        </div>
+    </main>
+</body>
+</html>

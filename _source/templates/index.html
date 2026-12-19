@@ -1,0 +1,154 @@
+<!-- Evigmae VonBenerot 2025 -->
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+
+<!-- PAGE PROPERTIES -->
+
+<head>
+    <title>Benerot</title>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'none';
+                   base-uri 'none';
+                   form-action 'none';
+                   style-src 'self';
+                   img-src 'self'">
+    <meta name="google-site-verification" content="ccvPHy1x4VUOdbGYnHJ1qlmpys-u36-ADr81DNs-Mc0" />
+
+    <link rel="stylesheet" href="/Style_social.css">
+    <link rel="stylesheet" href="/Style_index.css">
+    <link rel="icon" type="image/png" href="/images/favicon%20x16.png" sizes="16x16"/>
+    <link rel="icon" type="image/png" href="/images/favicon%20x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/images/favicon%20x48.png" sizes="48x48" />
+
+    <!-- Link previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ url }}">
+    <meta property="og:title" content="Benerot">
+    <meta property="og:description" content="{{ home.preview }}">
+    <meta property="og:image" content="https://benerot.com/images/benerot-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{ home.cover }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://benerot.com/images/benerot-preview.png">
+    <meta name="twitter:image:alt" content="{{ home.cover }}">
+
+    {{ head }}
+</head>
+
+<body>
+    <main>
+
+        <!-- PAGE TITLE -->
+
+        <header>
+            <img src="/images/title.png" alt="Benerot">
+        </header>
+
+        <!-- SOCIAL MEDIA LINKS -->
+
+        <div id="social">
+            <a title="{{ common.x }}" href="https://x.com/BenerotEmpire" target="_blank" rel="noopener"><div class="brand" id="X"></div></a>
+            <a title="{{ common.bluesky }}" href="https://bsky.app/profile/benerot.com" target="_blank" rel="noopener"><div class="brand" id="Bluesky"></div></a>
+            <a title="{{ common.youtube }}" href="https://youtube.com/@BenerotEmpire" target="_blank" rel="noopener"><div class="brand" id="Youtube"></div></a>
+            <a title="{{ common.steam }}" href="https://store.steampowered.com/dev/benerot" target="_blank" rel="noopener"><div class="brand" id="Steam"></div></a>
+            <a title="{{ common.discord }}" href="https://discord.gg/NggqrN5" target="_blank" rel="noopener"><div class="brand" id="Discord"></div></a>
+            <a title="{{ common.twitch }}" href="https://www.twitch.tv/benerotempire" target="_blank" rel="noopener"><div class="brand" id="Twitch"></div></a>
+            <a title="{{ common.instagram }}" href="https://www.instagram.com/benerotempire/" target="_blank" rel="noopener"><div class="brand" id="Instagram"></div></a>
+        </div>
+
+        {{ switcher }}
+
+        <!-- RECENTLY RELEASED -->
+
+        <div id="GameCategory" class="game-category">
+            <div id="gamesTitle" class="games-title">
+                <h1>{{ home.recent }}</h1>
+            </div>
+            <!-- PROJECT VESTA -->
+            <div id="Project_Vesta">
+                <a href="alittleage/index.html" aria-label="A Little Age">
+                    <div class="card" id="P01"></div>
+                </a>
+            </div>
+            <!-- PROJECT VULCAN
+            <div id="Project_Vulcan">
+                <a href="warkings.html" target="_self">
+                    <div class="card" id="C02"></div>
+                </a>
+            </div>
+            -->
+        </div>
+
+        <!-- FINISHED TITLES -->
+
+        <div class="game-category">
+            <div class="games-title">
+                <h1>{{ home.released }}</h1>
+            </div>
+
+            <!-- BANDITS -->
+            <div id="Bandits">
+                <a href="bandits.html" aria-label="Bandits">
+                    <div class="card" id="A03"></div>
+                </a>
+            </div>
+
+            <!-- ASTERMINER -->
+            <div id="Asterminer">
+                <a href="asterminer.html" aria-label="Asterminer">
+                    <div class="card" id="B01"></div>
+                </a>
+            </div>
+        </div>
+
+        <!-- ABOUT BENEROT -->
+
+        <div id="about">
+            <h1>{{ home.about }}</h1>
+            <p>{{ home.hello }}<br>
+                {{ home.games }}<br>
+                {{ home.experience }}<br>
+                {{ home.goodbye }}</p>
+
+            <img src="/images/Benerot%20Logo.png" alt="{{ common.logo }}">
+        </div>
+
+        <!-- CONTACT INFO -->
+
+        <footer id="contact">
+
+            <p>{{ home.email }}<br>
+                {{ home.credit }}</p>
+
+        </footer>
+
+        <div id="preload">
+            <!-- Social Branding -->
+            <img src="/images/b_x_color.png" alt="">
+            <img src="/images/b_bluesky_color.png" alt="">
+            <img src="/images/b_youtube_color.png" alt="">
+            <img src="/images/b_steam_color.png" alt="">
+            <img src="/images/b_twitch_color.png" alt="">
+            <img src="/images/b_discord_color.png" alt="">
+            <img src="/images/b_instagram_color.png" alt="">
+
+            <!-- Vesta -->
+            <img src="/images/IB_P01_hover.png" alt="">
+
+            <!-- Vulcan -->
+            <img src="/images/IB_C02_hover.png" alt="">
+
+            <!-- Bandits -->
+            <img src="/images/IB_A03_hover.png" alt="">
+            <!-- Asterminer -->
+            <img src="/images/IB_B01_hover.png" alt="">
+
+        </div>
+    </main>
+</body>
+</html>
+
+<!-- Evigmae VonBenerot -->
